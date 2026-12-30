@@ -1,7 +1,7 @@
 // Meta Conversions API relay for prettywoman-termine.velonify.de and www.prettywoman-brautmoden.de
 // Receives events from the LP (with consent incl. fbp/fbc, without consent cookieless), adds IP + user agent, forwards to Meta.
 
-const EVENTS = new Set(['PageView', 'ViewContent', 'TerminGebucht']);
+const EVENTS = new Set(['PageView', 'ViewContent', 'TerminGebucht', 'Lead']);
 const GRAPH = 'https://graph.facebook.com/v21.0';
 
 // ALLOWED_ORIGIN: comma-separated list (LP + main site)
